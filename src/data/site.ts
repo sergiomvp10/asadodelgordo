@@ -11,6 +11,7 @@ export interface Sede {
   telefono: string
   whatsapp: string
   pedidoUrl: string
+  imagen: string
   lat: number
   lng: number
 }
@@ -25,6 +26,7 @@ export const SEDES: Sede[] = [
     telefono: '310 338 8122',
     whatsapp: '573103388122',
     pedidoUrl: 'https://elasadodelgordo3887.yuumi.co/?branch=434',
+    imagen: '/img/sedes/tunja.webp',
     lat: 5.5460179,
     lng: -73.3488342,
   },
@@ -37,6 +39,7 @@ export const SEDES: Sede[] = [
     telefono: '322 200 9657',
     whatsapp: '573222009657',
     pedidoUrl: 'https://elasadodelgordo3887.yuumi.co/?branch=430',
+    imagen: '/img/sedes/duitama.webp',
     lat: 5.8323157,
     lng: -73.032143,
   },
@@ -49,6 +52,7 @@ export const SEDES: Sede[] = [
     telefono: '321 764 8952',
     whatsapp: '573217648952',
     pedidoUrl: 'https://elasadodelgordo3887.yuumi.co/?branch=433',
+    imagen: '/img/sedes/sogamoso.webp',
     lat: 5.7182501,
     lng: -72.9233104,
   },

@@ -1,4 +1,4 @@
-import { Mail, Phone } from 'lucide-react'
+import { Mail, MapPin, Phone } from 'lucide-react'
 import { CONTACTO, SEDES } from '../data/site'
 import IconoRed from './IconoRed'
 import { pedidoClick, trackEvent } from '../analytics'
@@ -27,16 +27,19 @@ export default function Sedes() {
                 rel="noopener noreferrer"
                 onClick={() => trackEvent('como_llegar_click', { sede: sede.id })}
                 aria-label={`Cómo llegar a la sede ${sede.ciudad}`}
-                className="relative block aspect-square overflow-hidden sm:aspect-[4/3]"
+                className="group relative block aspect-square overflow-hidden bg-black"
               >
-                <iframe
-                  title={`Mapa sede ${sede.ciudad}`}
-                  src={`https://www.google.com/maps?q=${sede.lat},${sede.lng}&z=16&output=embed`}
-                  className="pointer-events-none absolute -top-16 left-0 h-[calc(100%+4rem)] w-full grayscale-[30%]"
+                <img
+                  src={sede.imagen}
+                  alt={`Sede Asado del Gordo ${sede.ciudad} - ${sede.lugar}`}
                   loading="lazy"
-                  tabIndex={-1}
-                  referrerPolicy="no-referrer-when-downgrade"
+                  decoding="async"
+                  className="h-full w-full object-cover transition duration-300 group-hover:scale-105"
                 />
+                <span className="absolute bottom-2 right-2 inline-flex items-center gap-1 rounded-full bg-black/75 px-2.5 py-1 text-[11px] font-semibold text-white backdrop-blur-sm">
+                  <MapPin className="h-3 w-3 text-gordo-yellow" />
+                  Cómo llegar
+                </span>
               </a>
               <div className="flex flex-1 flex-col p-3 sm:p-4">
                 <h3 className="font-display text-2xl leading-none tracking-wide text-gordo-yellow sm:text-3xl">{sede.ciudad}</h3>
