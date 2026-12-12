@@ -14,13 +14,13 @@ export default function Hero() {
       <div className="relative mx-auto grid max-w-6xl items-center gap-14 px-4 pb-16 pt-4 md:gap-10 sm:pt-10 md:grid-cols-2 md:pb-24 md:pt-16">
         <div className="text-center md:text-left">
           <img
-            src="/brand/logo-completo.svg"
+            src="/brand/logo-portada-horizontal.svg"
             alt="Asado del Gordo - Sabor adictivo"
             style={{ animationDelay: '0ms' }}
-            className="entrar mx-auto h-36 w-auto drop-shadow-[0_8px_24px_rgba(0,0,0,0.6)] sm:h-60 md:mx-0"
+            className="entrar mx-auto h-36 w-auto max-w-full drop-shadow-[0_8px_24px_rgba(0,0,0,0.6)] sm:h-48 md:mx-0 md:h-52"
           />
-          <h1 style={{ animationDelay: '150ms' }} className="entrar mt-4 font-display sm:mt-6 text-5xl leading-[0.95] tracking-wide sm:text-6xl">
-            Hamburguesas <span className="text-gordo-yellow">cargadas</span> con flow boyacense
+          <h1 style={{ animationDelay: '150ms' }} className="entrar mt-4 font-display text-5xl leading-[0.95] tracking-wide sm:mt-6 sm:text-6xl">
+            Selecciona <span className="text-gordo-yellow">tu sede</span>
           </h1>
           <div className="mx-auto mt-5 grid max-w-sm grid-cols-3 gap-2 sm:mt-8 sm:gap-3 md:mx-0">
             {SEDES.map((sede, i) => (
